@@ -35,7 +35,6 @@ def EulerSolve(y0, x0, h, f, x_n):
 
     print(f"{'X Value':>3} {'Y Value':>8}")
     print("----------------")
-    #      1234567890123456
     
     for x, y in Pairs: 
         print(f"{x:>3.3f} {y:>8.3f}")
