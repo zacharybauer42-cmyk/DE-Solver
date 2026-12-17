@@ -1,4 +1,4 @@
-# create the slope function
+# This is the derivative funciton, change the return statement to reflect your given equation
 def slope(x, y): 
     return 2*x + y
 
@@ -40,3 +40,4 @@ def EulerSolve(y0, x0, h, f, x_n):
         print(f"{x:>3.3f} {y:>8.3f}")
 
 EulerSolve(y0 = 2, x0 = 1, h = 0.5, f = slope, x_n = 2)
+
