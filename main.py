@@ -40,4 +40,3 @@ def EulerSolve(y0, x0, h, f, x_n):
         print(f"{x:>3.3f} {y:>8.3f}")
 
 EulerSolve(y0 = 2, x0 = 1, h = 0.5, f = slope, x_n = 2)
-
